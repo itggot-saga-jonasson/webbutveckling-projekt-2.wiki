@@ -1,7 +1,7 @@
 # 2019-01-10
 
 ### Vad har jag gjort?
-Jag har förbättrat min "algoritm" (?) och den skapar nu bättre berättelser med olika slut och fungerande pronomen, om än de inte är så sammanhängande.
+Jag har förbättrat min "algoritm" (?) och den skapar nu bättre berättelser med olika slut och fungerande pronomen, även om det inte är så sammanhängande.
 
 ### Vad gick bra?
 Majoriteten av det jag gjorde gick ganska snabbt och bra. Få berättelser som genereras är sammanhängande, men jag bryr mig inte, det har en viss charm :).
