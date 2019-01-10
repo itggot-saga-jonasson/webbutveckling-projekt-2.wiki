@@ -1,3 +1,17 @@
+# 2019-01-10
+
+### Vad har jag gjort?
+Jag har förbättrat min "algoritm" (?) och den skapar nu bättre berättelser med olika slut och fungerande pronomen, om än de inte är så sammanhängande.
+
+### Vad gick bra?
+Majoriteten av det jag gjorde gick ganska snabbt och bra. Få berättelser som genereras är sammanhängande, men jag bryr mig inte, det har en viss charm :).
+
+### Vilka problem hade jag?
+Jag har ett problem som jag inte löst än - en if-sats kollar subjektets första bokstav för att ta reda på om "a" eller "an" är den lämpligare artikeln, men just nu är den fast på att alltid välja "an", och jag förstår inte riktigt varför.
+
+### Vad ska göras nästa gång?
+Förhoppningsvis fixa if-satsen som inte vill fungera... Kanske även gå över lite mer till att dekorera sidan i ett jultema. Jag har några idéer på potentiella utökningar till sidan, men jag är osäker på om jag ska satsa på dem.
+
 # 2018-12-20
 
 ### Vad har jag gjort?
