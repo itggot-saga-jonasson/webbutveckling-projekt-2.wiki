@@ -1,3 +1,17 @@
+# 2019-01-17
+### Vad har jag gjort?
+Jag lade till en bild till headern. Jag försökte lösa mitt tidigare problem med texten, men lyckades inte.
+
+### Vad gick bra?
+Jag skapade en enkel bild i Adobe XD som jag lade till till headern, vilket gav lite extra detalj till sidan.
+
+### Vilka problem hade jag?
+Jag fixade inte mitt tidigare problem eftersom jag inte kan fundera ut varför det inte vill funka...
+
+### Vad ska göras nästa gång?
+Förhoppningsvis fixa det där problemet...
+
+
 # 2019-01-10
 
 ### Vad har jag gjort?
