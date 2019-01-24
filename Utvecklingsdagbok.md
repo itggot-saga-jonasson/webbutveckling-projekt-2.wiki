@@ -1,3 +1,17 @@
+# 2019-01-24
+### Vad har jag gjort?
+Jag har fixat problemet jag hade (yay!) (jag fick hjälp från min lärare) samt såg till att sidan fungerar bra för olika mobila enheter.
+
+### Vad gick bra?
+Det mesta? Jag har bestämt mig att sidan är klar nu, så det är bra!
+
+### Vilka problem hade jag?
+Jag gav upp i att fixa a/an problemet själv... Men annars, inte så mycket!
+
+### Vad ska göras nästa gång?
+Jag måste spela in en video, men annars är jag klar, så inget...
+
+
 # 2019-01-17
 ### Vad har jag gjort?
 Jag lade till en bild till headern. Jag försökte lösa mitt tidigare problem med texten, men lyckades inte.
